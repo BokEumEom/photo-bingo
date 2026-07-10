@@ -1,0 +1,6 @@
+{
+  "name": "Photo Bingo",
+  "description": "A delightful, Toss-inspired summer photo bingo challenge app. Capture memories, complete bingo grids, and share with your friends!",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
